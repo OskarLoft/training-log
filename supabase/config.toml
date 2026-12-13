@@ -1,0 +1,5 @@
+project_id = "training-log"
+
+[functions.training-sign-in]
+entrypoint = "./functions/training-sign-in/index.js"
+verify_jwt = false
